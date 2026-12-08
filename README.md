@@ -18,13 +18,27 @@ A WooCommerce shipping method plugin that fetches real-time quotes from the [Zas
 
 ## Installation
 
-1. Clone or download this repository into your WordPress plugins directory:
-   ```
-   wp-content/plugins/zaslat-shipping/
-   ```
-2. Activate **Zaslat Shipping** in **WP Admin → Plugins**.
-3. Go to **WooCommerce → Zaslat Shipping** and enter your API key.
-4. Go to **WooCommerce → Settings → Shipping → Zones**, open a zone, click **Add shipping method**, and select **Zaslat**.
+**[Download the plugin (zip of the latest version)](https://github.com/fredpiuma/zaslat-woocommerce-plugin/releases/latest/download/zaslat-woocommerce-plugin.zip)**
+
+This zip contains only the plugin files. Do not use GitHub's "Source code (zip)" to install: it includes development files and the folder gets the wrong name.
+
+### From the WordPress dashboard
+
+1. Download the zip using the link above.
+2. Go to **Plugins → Add New → Upload Plugin**, choose the file and click **Install Now**.
+3. Activate **Zaslat Shipping**.
+4. Go to **WooCommerce → Zaslat Shipping** and enter your API key.
+5. Go to **WooCommerce → Settings → Shipping → Zones**, open a zone, click **Add shipping method**, and select **Zaslat**.
+
+To update, upload the zip of the new version the same way and confirm replacing the installed one.
+
+### With WP-CLI
+
+```bash
+wp plugin install https://github.com/fredpiuma/zaslat-woocommerce-plugin/releases/latest/download/zaslat-woocommerce-plugin.zip --force --activate
+```
+
+The same command installs and updates: `--force` replaces the installed version with the latest, since the plugin has no automatic updates from the dashboard.
 
 ## Configuration
 
@@ -87,6 +101,10 @@ Customer fills in checkout address
               └─▶ add_rate() — one WooCommerce shipping option per selectable carrier
 ```
 
+## Releasing a version
+
+See the "Versões e releases" section in [`AGENTS.md`](AGENTS.md). Changes are listed in [`CHANGELOG.md`](CHANGELOG.md).
+
 ## Authors
 
 **Frederico Castro** — Senior Web Developer & Software Architect with 17+ years of experience specializing in PHP, WooCommerce, and high-complexity e-commerce ecosystems.
@@ -129,13 +147,27 @@ Plugin de método de envio para WooCommerce que busca cotações em tempo real n
 
 ## Instalação
 
-1. Clone ou baixe este repositório no diretório de plugins do WordPress:
-   ```
-   wp-content/plugins/zaslat-shipping/
-   ```
-2. Ative o **Zaslat Shipping** em **WP Admin → Plugins**.
-3. Acesse **WooCommerce → Zaslat Shipping** e insira sua chave de API.
-4. Acesse **WooCommerce → Configurações → Envio → Zonas**, abra uma zona, clique em **Adicionar método de envio** e selecione **Zaslat**.
+**[Baixar o plugin (zip da última versão)](https://github.com/fredpiuma/zaslat-woocommerce-plugin/releases/latest/download/zaslat-woocommerce-plugin.zip)**
+
+Esse zip tem só os arquivos do plugin. Não use o "Source code (zip)" do GitHub para instalar: ele traz arquivos de desenvolvimento e a pasta fica com o nome errado.
+
+### Pelo painel do WordPress
+
+1. Baixe o zip pelo link acima.
+2. Em **Plugins → Adicionar novo → Enviar plugin**, escolha o arquivo e clique em **Instalar agora**.
+3. Ative o **Zaslat Shipping**.
+4. Acesse **WooCommerce → Zaslat Shipping** e insira sua chave de API.
+5. Acesse **WooCommerce → Configurações → Envio → Zonas**, abra uma zona, clique em **Adicionar método de envio** e selecione **Zaslat**.
+
+Para atualizar, envie o zip da versão nova da mesma forma e confirme a substituição da versão instalada.
+
+### Pelo WP-CLI
+
+```bash
+wp plugin install https://github.com/fredpiuma/zaslat-woocommerce-plugin/releases/latest/download/zaslat-woocommerce-plugin.zip --force --activate
+```
+
+O mesmo comando instala e atualiza: o `--force` substitui a versão instalada pela última, já que o plugin não tem atualização automática pelo painel.
 
 ## Configuração
 
